@@ -2,6 +2,10 @@
 
 参考 [nolangz/popup-book-constraints](https://github.com/nolangz/popup-book-constraints) 风格制作的 **1080×1080（1:1）** 34 秒定格纸艺立体书介绍视频，基于 [HyperFrames](https://hyperframes.heygen.com) + Three.js。
 
+![三个画面：Neon 登场、五大机关、立体书定格收尾](assets/readme/storyboard.jpg)
+
+*第 9、20、33 秒的画面。成片未放进仓库，可用 `npm run render` 渲染。*
+
 ## 内容结构（34.0s · 5 幕）
 
 1. **两难抉择（0.0–5.3s）**：胡桃木桌上的卡纸天平对比轻快的 Hydrogen 与沉重的 Carbon。
